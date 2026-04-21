@@ -6,6 +6,8 @@ import WhyUsPage from "./pages/WhyUsPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import ProductsPage from "./pages/ProductsPage";
 import ContactPage from "./pages/ContactPage";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const App = () => {
   return (
@@ -18,6 +20,16 @@ const App = () => {
       <ProjectsPage />
       <ProductsPage />
       <ContactPage />
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        hideProgressBar={false}
+        newestOnTop
+        closeOnClick
+        pauseOnHover
+        draggable
+        theme="dark"
+      />
     </main>
   );
 };
